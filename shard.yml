@@ -1,0 +1,10 @@
+name: ara3823
+version: 0.1.0
+authors:
+  - allyxzs
+description: "City Barriers Diary — local diary of barriers and wins in accessible urban mobility with a timeline (ARA 3823, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3823:
+    main: src/main.cr
